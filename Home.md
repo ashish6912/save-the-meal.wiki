@@ -16,7 +16,6 @@ Pre-booking Meal Facility (useful for Office vendors e.g., HungerBox)
 
 ![Screenshot 2022-09-24 183058](https://user-images.githubusercontent.com/20380536/192152242-5c338592-5a7c-473a-bc57-83b1f3946e11.jpg)
 
-<img width="953" alt="image" src="https://user-images.githubusercontent.com/20380536/192158434-f2584287-226b-42ae-ae59-77df3b7748c2.png">
-
+<img width="835" alt="image" src="https://user-images.githubusercontent.com/20380536/192158570-8b4fd936-9f0c-4ea8-a88f-97991fac173e.png">
 
 
